@@ -1,0 +1,1 @@
+fetch('https://api.github.com/repos/birgis-cze/bStream-Releases/releases/latest').then(r=>{if(!r.ok)throw Error();return r.json()}).then(r=>{if(typeof r.tag_name==='string')document.getElementById('version').textContent=' · '+r.tag_name}).catch(()=>{});

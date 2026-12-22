@@ -1,3 +1,7 @@
+<!-- BSTREAM-WEB-START -->
+[Web b:Stream](https://birgis-cze.github.io/bStream-Releases/cs/)
+<!-- BSTREAM-WEB-END -->
+
 <!-- BSTREAM-PUB-START -->
 ![b:Stream](assets/bstream/banner-cs.png)
 

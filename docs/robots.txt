@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://birgis-cze.github.io/bStream-Releases/sitemap.xml
