@@ -1,1 +1,39 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://birgis-cze.github.io/bStream-Releases/</loc></url><url><loc>https://birgis-cze.github.io/bStream-Releases/cs/</loc></url><url><loc>https://birgis-cze.github.io/bStream-Releases/sk/</loc></url></urlset>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/cs/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/sk/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/guides/radio/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/guides/music-filter/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/guides/car-radio/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/cs/guides/radio/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/cs/guides/music-filter/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/cs/guides/car-radio/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/sk/guides/radio/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/sk/guides/music-filter/</loc>
+  </url>
+  <url>
+    <loc>https://birgis-cze.github.io/bStream-Releases/sk/guides/car-radio/</loc>
+  </url>
+</urlset>
