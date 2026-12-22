@@ -1,0 +1,18 @@
+name: Feature request
+description: Feature request for b:Stream
+body:
+  - type: markdown
+    attributes:
+      value: "English, Czech and Slovak are welcome. Do not include private data."
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe your idea
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: How would it help?
+    validations:
+      required: true
